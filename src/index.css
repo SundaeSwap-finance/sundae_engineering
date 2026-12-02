@@ -10,7 +10,8 @@
   --surface-raised: oklch(0.998 0.002 95); /* lifted white card / field */
 
   --stroke-subtle: oklch(0.9 0.006 90); /* hairline rules */
-  --stroke-strong: oklch(0.82 0.008 85); /* field borders, strong rules */
+  --stroke-strong: oklch(0.82 0.008 85); /* strong rules, secondary button borders */
+  --stroke-field: oklch(0.64 0.01 80); /* form field borders (3:1 on lifted white) */
 
   --text-primary: oklch(0.25 0.012 65); /* warm near-black ink */
   --text-secondary: oklch(0.42 0.012 65); /* body and supporting copy */
@@ -42,6 +43,7 @@ body,
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
 }
 
 body {
@@ -102,8 +104,17 @@ body {
   }
 
   /* Editorial highlighter — a clean amber wash behind ink, reserved for the
-     one phrase that carries each section. Wraps cleanly across lines. */
+     one phrase that carries each section. Wraps cleanly across lines.
+     It sits behind the rest of its headline so that tight leading lets the
+     neighbouring lines' descenders and ascenders show over the wash. */
+  h1,
+  h2 {
+    isolation: isolate;
+  }
+
   .marker {
+    position: relative;
+    z-index: -1;
     background-color: var(--accent-soft);
     border-radius: var(--radius-sm);
     padding: 0.02em 0.12em;
@@ -133,7 +144,7 @@ body {
 
   .field-input {
     width: 100%;
-    border: 1px solid var(--stroke-strong);
+    border: 1px solid var(--stroke-field);
     border-radius: var(--radius);
     background-color: var(--surface-raised);
     color: var(--text-primary);
@@ -150,13 +161,6 @@ body {
     outline: none;
     border-color: var(--accent-ink);
     box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent) 32%, white);
-  }
-
-  .scroll-track {
-    scrollbar-width: none;
-  }
-  .scroll-track::-webkit-scrollbar {
-    display: none;
   }
 
   .status-dot {

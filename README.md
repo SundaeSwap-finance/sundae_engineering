@@ -1,6 +1,6 @@
 # Sundae Engineering Site
 
-This repo packages the existing `sundae_engineering.js` concept into a runnable React site using Vite and Tailwind CSS.
+The Sundae Engineering landing page: a single-page React site built with Vite and Tailwind CSS. `PRODUCT.md` describes the audience and voice, and `DESIGN.md` the visual system.
 
 ## Quick start
 
@@ -22,7 +22,10 @@ Preview server runs on `http://localhost:4318`.
 
 ## Project structure
 
-- `src/SundaeSite.jsx`: main page component migrated from the original JS file
-- `src/main.jsx`: app entry point
-- `src/index.css`: Tailwind directives + base styling
-- `public/sundae-logo.svg`: local logo asset
+- `src/SundaeSite.jsx`: page composition
+- `src/layout/`: header and footer
+- `src/sections/`: one file per page section, each holding its own copy
+- `src/components/`: shared pieces (section headings, contact form, hero illustration)
+- `src/config.js`: contact address
+- `src/index.css`: design tokens and component classes
+- `public/sundae-mark.svg`: logo mark
