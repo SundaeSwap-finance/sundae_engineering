@@ -1,7 +1,6 @@
 import React from "react";
 import ContactForm from "../components/ContactForm.jsx";
 import SectionIntro from "../components/SectionIntro.jsx";
-import { CONTACT_EMAIL, CONTACT_MAILTO } from "../config.js";
 
 export default function ContactSection() {
   return (
@@ -22,8 +21,7 @@ export default function ContactSection() {
               </>
             }
           >
-            The first conversation is free. You can also email{" "}
-            <a className="link-accent" href={CONTACT_MAILTO}>{CONTACT_EMAIL}</a>.
+            A few sentences is enough, and the first conversation is free.
           </SectionIntro>
         </div>
 

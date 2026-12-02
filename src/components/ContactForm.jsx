@@ -138,12 +138,8 @@ export default function ContactForm() {
           rows={5}
           required
           aria-required="true"
-          aria-describedby="message-hint"
           className="field-input resize-y"
         />
-        <span id="message-hint" className="text-sm leading-6 text-fg-muted">
-          A few sentences are enough.
-        </span>
       </div>
 
       {status === "error" ? (
