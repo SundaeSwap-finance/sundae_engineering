@@ -22,7 +22,8 @@ export default function ContactSection() {
               </>
             }
           >
-            A few sentences is enough, and the first conversation is free.
+            The first conversation is free. You can also email{" "}
+            <a className="link-accent" href={CONTACT_MAILTO}>{CONTACT_EMAIL}</a>.
           </SectionIntro>
         </div>
 
