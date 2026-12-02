@@ -1,0 +1,32 @@
+import React from "react";
+import ContactForm from "../components/ContactForm.jsx";
+import SectionIntro from "../components/SectionIntro.jsx";
+
+export default function ContactSection() {
+  return (
+    <section
+      id="contact"
+      className="border-t border-stroke-subtle px-5 py-20 sm:px-8 sm:py-28"
+    >
+      <div className="mx-auto grid w-full max-w-content gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">
+        <div>
+          <SectionIntro
+            index="03"
+            label="Contact"
+            titleClassName="max-w-[16ch]"
+            title={
+              <>
+                Tell us about the work that takes longer{" "}
+                <span className="marker">than it should</span>.
+              </>
+            }
+          >
+            A few sentences is enough, and the first conversation is free.
+          </SectionIntro>
+        </div>
+
+        <ContactForm />
+      </div>
+    </section>
+  );
+}

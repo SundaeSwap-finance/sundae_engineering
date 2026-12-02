@@ -3,4 +3,5 @@ node_modules
 dist
 .vite
 .agents
+.playwright-mcp
 skills-lock.json

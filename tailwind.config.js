@@ -16,7 +16,7 @@ export default {
         stroke: {
           subtle: "var(--stroke-subtle)",
           DEFAULT: "var(--stroke-strong)",
-          field: "var(--stroke-strong)",
+          field: "var(--stroke-field)",
         },
         fg: {
           DEFAULT: "var(--text-primary)",
