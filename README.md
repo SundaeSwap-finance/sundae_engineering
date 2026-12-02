@@ -25,7 +25,7 @@ Preview server runs on `http://localhost:4318`.
 - `src/SundaeSite.jsx`: page composition
 - `src/layout/`: header and footer
 - `src/sections/`: one file per page section, each holding its own copy
-- `src/components/`: shared pieces (section headings, contact form, hero illustration)
+- `src/components/` contains the section headings, contact form, and logo mark.
 - `src/config.js`: contact address
 - `src/index.css`: design tokens and component classes
 - `public/sundae-mark.svg`: logo mark
